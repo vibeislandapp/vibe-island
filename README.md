@@ -1,6 +1,6 @@
 # Vibe Island
 
-**Dynamic Island for your AI agents — a macOS notch panel for 25 AI coding agents: Claude Code, Codex, Gemini CLI, Cursor, and more.**
+**Dynamic Island for your AI agents — a macOS notch panel for 31 AI coding agents: Claude Code, Codex, Gemini CLI, Cursor, and more.**
 
 [![Website](https://img.shields.io/badge/Website-vibeisland.app-blue?style=flat-square&logo=google-chrome&logoColor=white)](https://vibeisland.app)
 [![Homebrew](https://img.shields.io/badge/Homebrew-Install-orange?style=flat-square&logo=homebrew&logoColor=white)](https://formulae.brew.sh/cask/vibe-island)
@@ -22,6 +22,8 @@ Download the latest release from **[vibeisland.app](https://vibeisland.app)**, o
 brew install --cask vibe-island
 ```
 
+Also on the [Mac App Store](https://apps.apple.com/us/app/id6818366218) as "Vibe Island: AI Agent Monitor". Every edition starts with a free trial; licenses do not carry over between the direct and App Store editions.
+
 ---
 
 ## Why Vibe Island
@@ -31,18 +33,26 @@ brew install --cask vibe-island
 - **Answer questions in one click** — when an agent asks you to choose, pick the option right in the panel
 - **Precise jump-back** — click a notification and land on the exact terminal tab, split pane, or IDE window that asked
 - **Plan review** — read full Markdown plans and send feedback before an agent starts editing
-- **Usage limits** — see subscription quota windows per provider before you hit the wall
-- **SSH Remote** — monitor agents running on remote servers from your Mac's notch
+- **Usage limits and alerts** — quota windows for Claude, Codex, Cursor, Grok, Antigravity, Kimi, GLM and MiniMax, with alerts before you run out, plus Claude and Codex reset cards
+- **Background tasks** — see the background commands and local ports an agent started, open a port or stop a command in one click
+- **Approvals survive restarts** — pending approvals, questions and plan reviews come back after Vibe Island updates or restarts
+- **SSH Remote** — monitor agents running on remote servers (and in Docker / Podman for Mistral Vibe) from your Mac's notch
+- **Desktop apps too** — Claude Desktop, the Codex app, Antigravity, Kimi Code and other agent apps, not just terminals
+- **Custom agents (beta)** — connect your own agent with one command per event ([guide](https://vibeisland.app/docs/custom-agents/))
 - **Zero config** — detected CLIs are set up automatically on first launch
-- **Native Swift** — under 50 MB RAM, near-zero idle CPU, no Electron; everything stays on your machine
+- **Native Swift** — under 100 MB RAM, near-zero idle CPU, no Electron; Apple silicon and Intel; your agent conversations and code stay on your Mac
 
-## Supported AI coding agents (25)
+## Supported AI coding agents (31)
 
-Claude Code · Codex · ZCode · Gemini CLI · Antigravity CLI · Cursor · Trae · OpenCode · MiMoCode · Droid · Qoder · Qwen · Kimi Code · Kimi · DeepSeek · Mistral Vibe · Copilot · CodeBuddy · WorkBuddy · Kiro · Hermes · Amp · Pi Agent · Oh My Pi · Gajae Code
+Claude Code · Codex · ZCode · Gemini CLI · Antigravity · Cursor · Trae · OpenCode · MiMoCode · Droid · Devin · Qoder · QoderWork · Qwen · QwenWork · Grok Build · Kimi Code · Kimi · DeepSeek (CodeWhale) · DeepSeek Harness · Mistral Vibe · Copilot · CodeBuddy · WorkBuddy · Doubao Work (Beta) · Kiro · Hermes · Amp · Pi Agent · Oh My Pi · Gajae Code
 
-## Supported terminals & IDEs (20)
+Doubao Work is not available in the Mac App Store edition.
 
-iTerm2 · Terminal.app · Ghostty · Warp · WezTerm · Kitty · Zellij · Otty · VS Code · Cursor · Zed · and more — including split panes and tabs
+## Supported terminals, IDEs & agent apps
+
+**Terminals:** iTerm2 · Terminal.app · Ghostty · Warp · WezTerm · Kitty · Otty · tmux · Zellij · cmux, with exact tab and split-pane jump  
+**IDEs:** VS Code · Cursor · Antigravity · Zed and more  
+**Agent apps:** Codex and Claude desktop apps · T3 Code · Orca · Conductor, opened to the exact conversation
 
 ---
 
@@ -82,7 +92,7 @@ For usage questions, troubleshooting, and general chat. Search existing discussi
 One-time purchase with a free trial — no subscription. See [pricing](https://vibeisland.app/#pricing).
 
 **Which macOS versions are supported?**
-macOS 14 or later.
+macOS 14 or later, on Apple silicon or Intel.
 
 **Where can I see what changed in each release?**
 The [changelog](https://vibeisland.app/changelog/) lists every shipped update.

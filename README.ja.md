@@ -36,13 +36,17 @@ Vibe Island のバージョン、macOS バージョン、使用中の CLI ツー
 
 ---
 
-## 対応 CLI ツール
+## 対応 AI コーディングエージェント（31）
 
-Claude Code · Codex · Gemini CLI · Cursor Agent · Droid · Qoder · Copilot · CodeBuddy · OpenCode
+Claude Code · Codex · ZCode · Gemini CLI · Antigravity · Cursor · Trae · OpenCode · MiMoCode · Droid · Devin · Qoder · QoderWork · Qwen · QwenWork · Grok Build · Kimi Code · Kimi · DeepSeek (CodeWhale) · DeepSeek Harness · Mistral Vibe · Copilot · CodeBuddy · WorkBuddy · Doubao Work (Beta) · Kiro · Hermes · Amp · Pi Agent · Oh My Pi · Gajae Code
 
-## 対応ターミナル
+Mac App Store 版は Doubao Work に対応していません。
 
-iTerm2 · Terminal.app · Ghostty · Warp · VS Code · Cursor · Alacritty · Kitty · cmux · WezTerm など
+## 対応ターミナル・IDE・エージェントアプリ
+
+ターミナル：iTerm2 · Terminal.app · Ghostty · Warp · WezTerm · Kitty · Otty · tmux · Zellij · cmux（タブと分割ペインへ正確にジャンプ）  
+IDE：VS Code · Cursor · Antigravity · Zed など  
+エージェントアプリ：Codex / Claude デスクトップ版 · T3 Code · Orca · Conductor（該当する会話を直接開く）
 
 ---
 

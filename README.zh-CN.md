@@ -36,13 +36,17 @@
 
 ---
 
-## 支持的 CLI 工具
+## 支持的 AI 编程 Agent（31 个）
 
-Claude Code · Codex · Gemini CLI · Cursor Agent · Droid · Qoder · Copilot · CodeBuddy · OpenCode
+Claude Code · Codex · ZCode · Gemini CLI · Antigravity · Cursor · Trae · OpenCode · MiMoCode · Droid · Devin · Qoder · QoderWork · Qwen · QwenWork · Grok Build · Kimi Code · Kimi · DeepSeek (CodeWhale) · DeepSeek Harness · Mistral Vibe · Copilot · CodeBuddy · WorkBuddy · 豆包工作（Beta）· Kiro · Hermes · Amp · Pi Agent · Oh My Pi · Gajae Code
 
-## 支持的终端
+Mac App Store 版不支持豆包工作。
 
-iTerm2 · Terminal.app · Ghostty · Warp · VS Code · Cursor · Alacritty · Kitty · cmux · WezTerm 等
+## 支持的终端、IDE 与 Agent 应用
+
+终端：iTerm2 · Terminal.app · Ghostty · Warp · WezTerm · Kitty · Otty · tmux · Zellij · cmux（精确跳到标签页与分屏）  
+IDE：VS Code · Cursor · Antigravity · Zed 等  
+Agent 应用：Codex 与 Claude 桌面版 · T3 Code · Orca · Conductor（直接打开对应对话）
 
 ---
 

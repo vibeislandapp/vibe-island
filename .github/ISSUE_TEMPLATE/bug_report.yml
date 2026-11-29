@@ -32,14 +32,33 @@ body:
       description: "Which CLI tool were you using?"
       options:
         - Claude Code
-        - Codex
+        - Codex (CLI)
+        - Codex (desktop app)
+        - Claude Desktop
+        - ZCode
         - Gemini CLI
+        - Antigravity
         - Cursor Agent
-        - Droid
-        - Qoder
-        - Copilot
-        - CodeBuddy
+        - Trae
         - OpenCode
+        - MiMoCode
+        - Droid
+        - Devin
+        - Qoder / QoderWork
+        - Qwen / QwenWork
+        - Grok Build
+        - Kimi Code / Kimi
+        - DeepSeek (CodeWhale) / DeepSeek Harness
+        - Mistral Vibe
+        - Copilot
+        - CodeBuddy / WorkBuddy
+        - Doubao Work
+        - Kiro
+        - Hermes
+        - Amp
+        - Pi Agent / Oh My Pi
+        - Gajae Code
+        - Custom agent
         - Multiple / Not specific
     validations:
       required: true
@@ -53,11 +72,16 @@ body:
         - Terminal.app
         - Ghostty
         - Warp
-        - VS Code / Cursor (integrated terminal)
-        - Alacritty
-        - Kitty
-        - cmux
         - WezTerm / Kaku
+        - Kitty
+        - Alacritty
+        - Otty
+        - cmux
+        - tmux / Zellij
+        - VS Code / Cursor (integrated terminal)
+        - Zed
+        - Agent desktop app (Codex, Claude, T3 Code, Orca, ...)
+        - SSH Remote
         - Other
     validations:
       required: false
